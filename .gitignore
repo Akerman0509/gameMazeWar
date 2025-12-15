@@ -1,0 +1,69 @@
+# =====================
+# Python bytecode
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =====================
+# Virtual environments
+# =====================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =====================
+# Packaging / build
+# =====================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =====================
+# Testing / coverage
+# =====================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# =====================
+# Logs & runtime files
+# =====================
+*.log
+*.pid
+
+# =====================
+# IDEs & editors
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# =====================
+# OS-specific
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Jupyter / notebooks
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Local config / secrets
+# =====================
+*.env
+config.local.*
+secrets.*
